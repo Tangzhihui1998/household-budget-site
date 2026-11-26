@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hartley Household Budget — Plan, Track, Save</title>
+<meta name="description" content="The Hartley household's budget: income, spending, budgets, savings goals and bills for November 2026 — all in one place, working offline.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/"><span class="brand-mark">H</span> Hartley Household Budget</a>
+    <nav>
+      <a href="#/" data-route="dashboard">Dashboard</a>
+      <a href="#/transactions" data-route="transactions">Transactions</a>
+      <a href="#/budgets" data-route="budgets">Budgets</a>
+      <a href="#/goals" data-route="goals">Goals</a>
+      <a href="#/bills" data-route="bills">Bills</a>
+    </nav>
+  </div>
+</header>
+<div class="month-bar">
+  <div class="wrap month-inner">
+    <button type="button" id="month-prev" aria-label="Previous month">‹</button>
+    <h1 id="month-title">November 2026</h1>
+    <button type="button" id="month-next" aria-label="Next month">›</button>
+    <span class="month-note">Maya &amp; Jordan, Emma (9), Noah (6) · Maple Court</span>
+  </div>
+</div>
+<main id="view" class="wrap"></main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>Hartley Household Budget — a household's own records, kept on this device. No account, no tracking, no network.</p>
+    <button type="button" id="reset-demo" class="btn small">Reset to original records</button>
+  </div>
+</footer>
+</body>
+</html>
